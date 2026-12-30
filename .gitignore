@@ -17,6 +17,7 @@ dist/
 .DS_Store
 *.log
 .env*
+history.db
 
 backend/.venv/
 __pycache__/
